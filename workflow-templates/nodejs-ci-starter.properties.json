@@ -1,8 +1,10 @@
 {
-    "name": "Organization Starter Workflow",
-    "description": "Organization NodeJS Init CI starter workflow.",
+    "name": "Node.js CI Starter",
+    "description": "Starter workflow for Node.js CI",
+    "iconName": "nodejs",
     "categories": [
-        "NPM Config"
+        "JavaScript",
+        "Node.js"
     ],
     "filePatterns": [
         "package.json$"
